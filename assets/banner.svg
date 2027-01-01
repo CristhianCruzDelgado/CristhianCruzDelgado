@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" role="img" aria-labelledby="title description">
+  <title id="title">Cristhian Cruz Delgado</title>
+  <desc id="description">Computer Science student at the Universidad de La Laguna, 2023–2027. Four groups of tiles rise from left to right, one for each year of the degree.</desc>
+  <rect width="1200" height="320" rx="16" fill="#5c068c"/>
+  <g fill="#ffffff" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif">
+    <text x="56" y="148" font-size="56" font-weight="700">Cristhian Cruz Delgado</text>
+    <text x="58" y="198" font-size="27">Computer Science student</text>
+    <text x="58" y="236" font-size="27">Universidad de La Laguna, 2023–2027</text>
+  </g>
+  <g fill="#ffffff">
+    <rect x="770" y="168" width="34" height="16" rx="3"/>
+    <rect x="770" y="190" width="34" height="16" rx="3"/>
+    <rect x="770" y="212" width="34" height="16" rx="3"/>
+    <rect x="770" y="234" width="34" height="16" rx="3"/>
+    <rect x="770" y="256" width="34" height="16" rx="3"/>
+    <rect x="810" y="168" width="34" height="16" rx="3"/>
+    <rect x="810" y="190" width="34" height="16" rx="3"/>
+    <rect x="810" y="212" width="34" height="16" rx="3"/>
+    <rect x="810" y="234" width="34" height="16" rx="3"/>
+    <rect x="810" y="256" width="34" height="16" rx="3"/>
+    <rect x="866" y="132" width="34" height="16" rx="3"/>
+    <rect x="866" y="154" width="34" height="16" rx="3"/>
+    <rect x="866" y="176" width="34" height="16" rx="3"/>
+    <rect x="866" y="198" width="34" height="16" rx="3"/>
+    <rect x="866" y="220" width="34" height="16" rx="3"/>
+    <rect x="906" y="132" width="34" height="16" rx="3"/>
+    <rect x="906" y="154" width="34" height="16" rx="3"/>
+    <rect x="906" y="176" width="34" height="16" rx="3"/>
+    <rect x="906" y="198" width="34" height="16" rx="3"/>
+    <rect x="906" y="220" width="34" height="16" rx="3"/>
+    <rect x="962" y="96" width="34" height="16" rx="3"/>
+    <rect x="962" y="118" width="34" height="16" rx="3"/>
+    <rect x="962" y="140" width="34" height="16" rx="3"/>
+    <rect x="962" y="162" width="34" height="16" rx="3"/>
+    <rect x="962" y="184" width="34" height="16" rx="3"/>
+    <rect x="1002" y="96" width="34" height="16" rx="3"/>
+    <rect x="1002" y="118" width="34" height="16" rx="3"/>
+    <rect x="1002" y="140" width="34" height="16" rx="3"/>
+    <rect x="1002" y="162" width="34" height="16" rx="3"/>
+    <rect x="1002" y="184" width="34" height="16" rx="3"/>
+    <rect x="1058" y="60" width="34" height="16" rx="3"/>
+    <rect x="1058" y="82" width="34" height="16" rx="3"/>
+    <rect x="1058" y="104" width="34" height="16" rx="3"/>
+    <rect x="1058" y="126" width="34" height="16" rx="3"/>
+    <rect x="1058" y="148" width="34" height="16" rx="3"/>
+    <rect x="1098" y="60" width="34" height="16" rx="3"/>
+    <rect x="1098" y="82" width="34" height="16" rx="3"/>
+    <rect x="1098" y="104" width="34" height="16" rx="3"/>
+    <rect x="1098" y="126" width="34" height="16" rx="3"/>
+    <rect x="1098" y="148" width="34" height="16" rx="3"/>
+  </g>
+  <g fill="#ffffff" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="17" text-anchor="middle">
+    <text x="807" y="156">Year 1</text>
+    <text x="903" y="120">Year 2</text>
+    <text x="999" y="84">Year 3</text>
+    <text x="1095" y="48">Year 4</text>
+  </g>
+</svg>
